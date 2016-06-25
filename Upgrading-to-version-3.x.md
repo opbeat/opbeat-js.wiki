@@ -8,4 +8,4 @@ Notable changes in v3:
 
 - The `angular-opbeat.*` files have been renamed. Release files for angular integration are now named `opbeat-angular.*`.
 
-- remove $opbeatProvider.install() from your configuration section.
+- Remove $opbeatProvider.install() from your configuration section.
